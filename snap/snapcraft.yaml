@@ -6,21 +6,20 @@ icon: snap/gui/xerj.png
 summary: Local search engine and MCP server for code, documents and AI agents
 description: |
   XERJ indexes code, documents and logs with full-text, vector and hybrid
-  search. The xerj command includes an Elasticsearch-compatible server,
-  folder indexing, a web console and an MCP stdio server.
+  search. The xerj command includes an Elasticsearch-compatible server, folder
+  indexing, a web console and an MCP stdio server.
 
-  **Examples**
+  **Getting started**
+
+  Start the server, index a project or start the MCP server:
 
      xerj --data-dir ~/xerj-data
      xerj autoindex ~/my-project
      xerj mcp
 
-  **File access**
+  **Access**
 
-  XERJ can use files in your home directory. To also use USB drives and
-  other removable media (/media, /mnt), run:
-
-     sudo snap connect xerj:removable-media
+  XERJ can use files in your home directory.
 license: Apache-2.0
 grade: stable
 confinement: strict
